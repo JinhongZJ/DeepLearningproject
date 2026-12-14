@@ -1,0 +1,20 @@
+{
+  "n_nodes": 120,
+  "feature_dim": 6,
+  "n_relations": 4,
+  "neighbors_per_relation": 4,
+  "n_classes": 3,
+  "noise_std": 0.25,
+  "seeds": [
+    0
+  ],
+  "train_frac": 0.6,
+  "val_frac": 0.15,
+  "test_frac": 0.25,
+  "epochs": 2,
+  "patience": 2,
+  "lr": 0.02,
+  "weight_decay": 0.0001,
+  "device": "cpu",
+  "deterministic": true
+}

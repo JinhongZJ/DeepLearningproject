@@ -1,0 +1,25 @@
+{
+  "dataset": "IMDB",
+  "feature_dim": 128,
+  "data_seed": 0,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hidden_dim": 64,
+  "dropout": 0.5,
+  "lr": 0.005,
+  "weight_decay": 0.0005,
+  "max_epochs": 300,
+  "patience": 30,
+  "budget_candidates": [
+    0,
+    4,
+    8
+  ],
+  "reported_budget": 4,
+  "device": "auto"
+}

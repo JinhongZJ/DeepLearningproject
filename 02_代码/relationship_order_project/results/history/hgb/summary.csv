@@ -1,0 +1,4 @@
+﻿dataset,full_macro_f1,full_sd,adaptive_macro_f1,adaptive_sd,K,M,nominal_full_terms,nominal_adaptive_terms,n_reported_runs
+ACM,0.8665,0.0014,0.8648,0.0029,14,28,56,42,5
+IMDB,0.6247,0.0003,0.6247,0.0003,4,15,30,19,5
+DBLP,0.8357,0.0027,0.8346,0.0035,4,15,30,19,5

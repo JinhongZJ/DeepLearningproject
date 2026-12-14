@@ -9,7 +9,6 @@ venv/
 .env
 .env.*
 outputs/
-results/
 data/HGB/
 *.pt
 *.pth
@@ -18,3 +17,5 @@ data/HGB/
 *.tmp
 .DS_Store
 Thumbs.db
+
+/02_代码/relationship_order_project/results/new_runs/

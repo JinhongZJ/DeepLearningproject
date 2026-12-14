@@ -1,0 +1,43 @@
+{
+  "source": "icassp_order_stc_feasibility_pack_v2.zip",
+  "source_sha256": "946022001eaf3f369b3648a621c7f7cff75c583f630119f9d362c3e5e5b9e2bf",
+  "files": [
+    {
+      "file": "toy_example_responses.npz",
+      "sha256": "d7c82388c18afcf85c646a0695386a8bbe3f4782244c81fa8720e4695d61c1d1",
+      "archive_matches": [
+        "icassp_order_stc_feasibility_pack/outputs/repro_check_a/toy_example_responses.npz",
+        "icassp_order_stc_feasibility_pack/outputs/toy_example_responses.npz"
+      ]
+    },
+    {
+      "file": "toy_geometry.csv",
+      "sha256": "c940f04fac452e461bdb1f6b0730e1a05d6968302e4f97b945c3f9e23aeb0599",
+      "archive_matches": [
+        "icassp_order_stc_feasibility_pack/outputs/toy_geometry.csv",
+        "icassp_order_stc_feasibility_pack/outputs/repro_check_a/toy_geometry.csv"
+      ]
+    },
+    {
+      "file": "toy_macro_f1.png",
+      "sha256": "c1d2c65013a4d3aa447a2bf45e762a228f0308033e0521bdeb755645b57c12b6",
+      "archive_matches": [
+        "icassp_order_stc_feasibility_pack/outputs/repro_check_a/toy_macro_f1.png"
+      ]
+    },
+    {
+      "file": "toy_results.csv",
+      "sha256": "da239da2972427bb1f9946814e04660d444a00450f5b11bae62c56820be75f1f",
+      "archive_matches": [
+        "icassp_order_stc_feasibility_pack/outputs/repro_check_a/toy_results.csv"
+      ]
+    },
+    {
+      "file": "toy_summary.json",
+      "sha256": "631f39e8063f1a8236e4a1742d3c7f18c61cd3ff105318cbfa1adb446f8f0dbb",
+      "archive_matches": [
+        "icassp_order_stc_feasibility_pack/outputs/repro_check_a/toy_summary.json"
+      ]
+    }
+  ]
+}
